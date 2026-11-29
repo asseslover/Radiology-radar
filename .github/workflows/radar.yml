@@ -1,0 +1,25 @@
+name: Radiology Radar Cloud
+on:
+  schedule:
+    - cron: '0 */4 * * *'
+  workflow_dispatch:
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install feedparser httpx groq
+      - env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: python scan.py
+      - run: |
+          git config user.name "Radar"
+          git config user.email "radar@bot"
+          git add alerts.json
+          git commit -m "Update alerts" || exit 0
+          git push

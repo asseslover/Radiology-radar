@@ -1,6 +1,41 @@
 [
   {
     "tag": "ADVANCE",
+    "title": "Harrison.ai unveils Harrison.Rad 2 radiology foundation model",
+    "body": "Unified AI model promises enhanced imaging analysis, potentially streamlining diagnostics and research across radiology departments worldwide",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeEkzcmxBZVVaRUNDcmZITWhWMW1zWmFmc0xEMHo5Z2Q5YldFa19VemhiMWVrVEIwLVdTRlltZWhyVFAtWC1ZVG9YbkNTM2d3VGhWM0Nqazg4MTJna2tIMXR6bjQ0dXdhVUlyYTJ3dUxONzNOcElBNlhvY093UnJYU2FYeWQ0aXB3el9rYUZCcWtYTFZxMXdSeGt4NXF4LW1yN0dvUGJPMEpCbmN0REEwSQ?oc=5",
+    "created_at": "30 Nov, 07:13 AM"
+  },
+  {
+    "tag": "ADVANCE",
+    "title": "Harrison.ai unveils Harrison.Rad 2 for X\u2011Ray CT report drafting",
+    "body": "AI foundation model automates X\u2011Ray and CT report generation, promising faster, consistent radiology reporting and potential workflow transformation.",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNkQ2TjRXdVJJNzRWal9jV2pFRnQxbW4zNlNTb2xibTNYU1ZUX1RQb2hidklOd3JmVVlFMkNXdkV2NlMycThPN2t2ci1sNXVELVJ0aVJOek9BeVl2ZzdlSEVOQlB5NF8tdEdvNE1DMmQyZFJST05wYXYwNFdyS3V3eGxCWkZjS0RaWDF2Y1ZPcDduajgxY1BpbGY5Ti16NmhCZkE?oc=5",
+    "created_at": "30 Nov, 07:13 AM"
+  },
+  {
+    "tag": "WEBINAR",
+    "title": "Konica Minolta Launches Advanced Exa\u00ae Platform at RSNA 2026",
+    "body": "New Exa\u00ae platform offers faster, AI\u2011enhanced imaging workflows, promising improved diagnostic efficiency for radiology departments.",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOemtjSW9QSDJCYWlUOFlSejBiVG9kbDRKLWpfLVFjblVUMjh6R2Zoa3ZhQks0VzRUOVh5ZkdGSXJtOW1iWkZlSGtXQW10UjBNb2lCM3cyTzFTMTUyMzF5OUVZaS11blpPY2dGYy1Dd3dCSmM1QXlkQlllZ05PbXkzdHllYWR5d3JERmswSFVTdlR1dVZQNnZiSk4xMlZua3lvVUFBRURpdGpiV1o5dmFGYQ?oc=5",
+    "created_at": "30 Nov, 07:13 AM"
+  },
+  {
+    "tag": "VACANCY",
+    "title": "Visva-Bharati Radiologist Vacancy 2026 \u2013 Apply Offline",
+    "body": "Apply offline for consultant radiology position in Jamnagar, Gujarat; immediate hiring opportunity.",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOGdBUFVmZmFWUDhBMmdMU1IzZUtIVmUycUFyQXdaZzZhUjNTc1lDb0I0aFZCVW1Rc0JJV04xWFJWMlg2ODJRQ3l1R29DR2tLUi1iOWhZZjVHOGxacE4zSGJzYnJlMTd1REZuU0pudEVyVmxfUUlKTm1yLVlRZGozeDNMbjlYWXZGQzI1anR2YXgwUQ?oc=5",
+    "created_at": "30 Nov, 07:13 AM"
+  },
+  {
+    "tag": "VACANCY",
+    "title": "Radiologist Vacancy at DNH & DD, Jamnagar 2026",
+    "body": "Apply online for multiple radiology and gynecology positions at DNH & DD, Jamnagar; immediate openings, competitive salary.",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXI4M2RKbHp0ZEptSEN6MThPdVFmVlpHMTZrTXZNQWNfV3FlMWlCYTBUVjFxT2JMYnU2UE5TRWJic2d3STRvRXN6R25QZl84c3lZZGZjLTZ5SFBTUUNIcFdITWl6M1AyZFNqaFlqdGkzdFdoWEtHTTN4VFlrZU5UN1lLdmo5VjN3clFSVEtCYkJRYjhQOUtfWV9B?oc=5",
+    "created_at": "30 Nov, 07:14 AM"
+  },
+  {
+    "tag": "ADVANCE",
     "title": "DeTangle: AI-driven motion deblurring for cardiac CT",
     "body": "Deep learning uses deformation maps to restore high-quality single-phase cardiac CT, improving image clarity without extra acquisition time",
     "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368675v1?rss=1",
